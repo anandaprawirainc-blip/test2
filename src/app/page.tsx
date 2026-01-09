@@ -14,6 +14,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Checkbox } from '@/components/ui/checkbox';
 import { Menu, X, Star, ArrowRight, CheckCircle, MessageCircle, Phone, Mail, MapPin, ExternalLink } from 'lucide-react';
 import Image from 'next/image';
+import FloatingCTA from '@/components/FloatingCTA';
 
 export default function HomePage() {
   const { language, toggleLanguage } = useLanguage();
@@ -1007,6 +1008,9 @@ I'd like to schedule a free consultation.`;
           </div>
         </div>
       </footer>
+
+      {/* Floating CTA */}
+      <FloatingCTA key={language} />
     </div>
   );
 }
